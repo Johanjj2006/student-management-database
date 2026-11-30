@@ -5,4 +5,4 @@ student-management-database/
 ├── insert_data.sql        → sample data
 ├── queries.sql            → joins, GROUP BY, top scorers, averages
 └── crud_operations.sql    → insert/update/delete/select examples
-'''
+```
