@@ -35,8 +35,9 @@ Three tables linked by primary & foreign keys:
 - **Overall topper** — `SUM()` + `ORDER BY ... LIMIT 1`
 
 ## 📸 Sample Output
-
-*(screenshots coming here)*
+<img width="295" height="123" alt="image" src="https://github.com/user-attachments/assets/94e4c6c7-114f-4be7-9eca-293bb04f11f5" />
+<img width="255" height="125" alt="image" src="https://github.com/user-attachments/assets/817fe71c-ba3a-4b2c-86e9-eb890b61343f" />
+<img width="166" height="55" alt="image" src="https://github.com/user-attachments/assets/a1def3ae-9292-445a-846e-7c1ce5e64c60" />
 
 ## 🛠️ Tech
 
